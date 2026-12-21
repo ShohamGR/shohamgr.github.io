@@ -15,8 +15,8 @@ header { grid-template-columns: 1fr 200px; gap: 55px }
 h1, h2 { font: normal 52px/1.1 Georgia, serif; letter-spacing: -.035em; color: #132f32; margin: 0 }
 p { margin: 14px 0 }
 nav, .links { display: flex; gap: 6px 17px; align-items: baseline; flex-wrap: wrap; font-weight: 600 }
-nav { margin-top: 20px }
-nav a + a::before { content: '/'; margin-right: 17px; color: #a3aeab; font-weight: 400 }
+nav { margin-top: 20px; gap: 8px 20px }
+nav a { white-space: nowrap }
 h2 { font-size: 32px; margin: 54px 0 16px }
 article { border-top: 1px solid #d6deda; padding: 28px 0; grid-template-columns: 200px 1fr; gap: 32px }
 article img { border-radius: 10px }
