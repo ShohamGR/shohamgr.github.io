@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shoham Grunblat</title>
   <meta name="description" content="Shoham Grunblat's research at the Technion on language models for tabular data and computer vision.">
-  <link rel="stylesheet" href="style.css?v=figures">
+  <link rel="stylesheet" href="style.css?v=academic">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -13,50 +13,53 @@
   <header>
     <div>
       <h1>Shoham Grunblat</h1>
-      <p>I work on machine learning at the <a href="https://www.technion.ac.il/en/">Technion</a>. I study how language models make predictions from tables. Can a model predict the price of a home from a few examples of recent sales? How much do the column names help?</p>
-      <p>Outside of research, I enjoy swimming and used to compete.</p>
+      <p>I work on machine learning at the <a href="https://www.technion.ac.il/en/">Technion</a>. I study how language models learn from tables when only a few rows are labeled.</p>
+      <p>I used to swim competitively and still enjoy swimming.</p>
       <nav aria-label="Contact and profiles">
-        <a href="mailto:shohamg@campus.technion.ac.il">Email</a>
-        <a href="https://scholar.google.com/citations?user=B4NnzpIAAAAJ&amp;hl=iw">Google Scholar</a>
-        <a href="https://github.com/ShohamGR">GitHub</a>
-        <a href="https://www.linkedin.com/in/shoham-grunblat/">LinkedIn</a>
-        <a href="https://x.com/SGrunblat">X (Twitter)</a>
+        <a href="mailto:shohamg@campus.technion.ac.il">Email</a> /
+        <a href="https://scholar.google.com/citations?user=B4NnzpIAAAAJ&amp;hl=iw">Scholar</a> /
+        <a href="https://github.com/ShohamGR">GitHub</a> /
+        <a href="https://www.linkedin.com/in/shoham-grunblat/">LinkedIn</a> /
+        <a href="https://x.com/SGrunblat">Twitter</a>
       </nav>
     </div>
     <img class="portrait" src="portrait.jpg" width="200" height="200" alt="Shoham Grunblat outdoors">
   </header>
   <section aria-labelledby="research">
     <h2 id="research">Research</h2>
-    <article class="wide">
+    <p class="intro">I’m interested in how models combine numbers and categories with text and images. I also build benchmarks to measure what each of these inputs contributes to a prediction.</p>
+    <article class="featured">
       <a class="figure" href="figures/tabgym.png" aria-label="Open full-size figure. TabGym converts labeled rows and a query into a prompt and predicts class probabilities.">
         <img src="figures/tabgym.png" alt="TabGym converts labeled rows and a query into a prompt and predicts class probabilities." width="2200" height="643" loading="lazy">
       </a>
       <div>
         <h3><a href="https://shohamgr.github.io/TabGym/">TabGym: Advancing Few-Shot Tabular Learning with Tabular Language Models</a></h3>
         <p class="authors"><strong>Shoham Grunblat</strong>, Alan Arazi, Eilam Shapira, Ofir Lindenbaum, Roi Reichart</p>
-        <p>We train and evaluate language models on tables with few labeled examples. We turn the rows into a prompt and use a single forward pass to predict a category or a numerical value.</p>
-        <div class="links"><time>2026</time>
-          <a href="https://shohamgr.github.io/TabGym/">Project</a>
-          <a href="https://github.com/ShohamGR/TabGym">Code</a>
-          <a href="https://huggingface.co/TabGym">Models</a>
+        <div>2026</div>
+        <div class="links">
+          <a href="https://shohamgr.github.io/TabGym/">project page</a> /
+          <a href="https://github.com/ShohamGR/TabGym">code</a> /
+          <a href="https://huggingface.co/TabGym">models</a> /
           <a href="https://shohamgr.github.io/TabGym/#citation">BibTeX</a>
         </div>
+        <p>We train language models to predict a missing value from a few labeled rows. One forward pass gives a distribution over classes or numerical values.</p>
       </div>
     </article>
-    <article class="wide">
+    <article>
       <a class="figure" href="figures/lighttar.png" aria-label="Open full-size figure. LightTAR combines PCA features with label-informed features from partial least squares.">
         <img src="figures/lighttar.png" alt="LightTAR combines PCA features with label-informed features from partial least squares." width="1464" height="333" loading="lazy">
       </a>
       <div>
         <h3><a href="https://arxiv.org/abs/2611.17600">LightTAR: Light and Fast Target-Aware Representations for Multimodal Tabular Learning</a></h3>
         <p class="authors">Eilam Shapira, Alan Arazi, <strong>Shoham Grunblat</strong>, Roi Reichart</p>
-        <p>When a table contains text or images, which features should a model keep? LightTAR uses training labels to identify features that help predict the target, alongside features that capture variation across examples.</p>
-        <div class="links"><time datetime="2026">2026</time>
-          <a href="https://arxiv.org/abs/2611.17600">arXiv</a>
-          <a href="https://arxiv.org/pdf/2611.17600">PDF</a>
-          <a href="https://github.com/eilamshapira/LightTAR">Code</a>
-          <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=iw&amp;user=B4NnzpIAAAAJ&amp;citation_for_view=B4NnzpIAAAAJ:d1gkVwhDpl0C">Scholar</a>
+        <div><em>arXiv</em>, 2026</div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.17600">arXiv</a> /
+          <a href="https://arxiv.org/pdf/2611.17600">pdf</a> /
+          <a href="https://github.com/eilamshapira/LightTAR">code</a> /
+          <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=iw&amp;user=B4NnzpIAAAAJ&amp;citation_for_view=B4NnzpIAAAAJ:d1gkVwhDpl0C">scholar</a>
         </div>
+        <p>LightTAR uses training labels to find predictive features in the hidden layers of a frozen text or image encoder.</p>
       </div>
     </article>
     <article>
@@ -66,13 +69,14 @@
       <div>
         <h3><a href="https://arxiv.org/abs/2605.10616">MulTaBench: Benchmarking Multimodal Tabular Learning with Text and Image</a></h3>
         <p class="authors">Alan Arazi, Eilam Shapira, <strong>Shoham Grunblat</strong>, Mor Ventura, Elad Hoffer, Gioia Blayer, David Holzmüller, Lennart Purucker, Gaël Varoquaux, Frank Hutter, Roi Reichart</p>
-        <p>When do photos or written descriptions improve predictions from a table? We built MulTaBench to test this question across 40 datasets. Half pair structured data with images and half pair it with text.</p>
-        <div class="links"><time datetime="2026">NeurIPS 2026 · Spotlight</time>
-          <a href="https://arxiv.org/abs/2605.10616">arXiv</a>
-          <a href="https://arxiv.org/pdf/2605.10616">PDF</a>
-          <a href="https://github.com/alanarazi7/MulTaBench">Code</a>
-          <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=iw&amp;user=B4NnzpIAAAAJ&amp;citation_for_view=B4NnzpIAAAAJ:u5HHmVD_uO8C">Scholar</a>
+        <div><em>NeurIPS</em>, 2026 <strong class="award">(Spotlight)</strong></div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2605.10616">arXiv</a> /
+          <a href="https://arxiv.org/pdf/2605.10616">pdf</a> /
+          <a href="https://github.com/alanarazi7/MulTaBench">code</a> /
+          <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=iw&amp;user=B4NnzpIAAAAJ&amp;citation_for_view=B4NnzpIAAAAJ:u5HHmVD_uO8C">scholar</a>
         </div>
+        <p>We curated 20 datasets with images and 20 with text to study when tuning an encoder for a prediction task helps a tabular model.</p>
       </div>
     </article>
     <article>
@@ -82,11 +86,12 @@
       <div>
         <h3><a href="https://doi.org/10.3390/urbansci10110621">Integrating Computer Vision and Geospatial Analysis to Understand Group Behavior Dynamics in Urban Parks</a></h3>
         <p class="authors">Shir Gravitz-Sela, Dalit Shach-Pinsly, <strong>Shoham Grunblat</strong>, Liad Mordechai, Ori Bryt, Pnina Plaut</p>
-        <p>We mapped where people spent time in two neighborhood parks. By combining video analysis with maps of park facilities, we compared how individuals, pairs and larger groups used each space throughout the day.</p>
-        <div class="links"><time datetime="2026">2026</time>
-          <a href="https://doi.org/10.3390/urbansci10110621">Urban Science</a>
-          <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=iw&amp;user=B4NnzpIAAAAJ&amp;citation_for_view=B4NnzpIAAAAJ:u-x6o8ySG0sC">Scholar</a>
+        <div><em>Urban Science</em>, 2026</div>
+        <div class="links">
+          <a href="https://doi.org/10.3390/urbansci10110621">paper</a> /
+          <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=iw&amp;user=B4NnzpIAAAAJ&amp;citation_for_view=B4NnzpIAAAAJ:u-x6o8ySG0sC">scholar</a>
         </div>
+        <p>We combined video and maps of two neighborhood parks to study how people use different areas of a park alone and in groups.</p>
       </div>
     </article>
   </section>
