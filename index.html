@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shoham Grunblat</title>
+  <meta name="description" content="Shoham Grunblat's research at the Technion on language models for tabular data and computer vision.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Shoham Grunblat</h1>
+      <p>I work on machine learning at the <a href="https://www.technion.ac.il/en/">Technion</a>. I study how language models make predictions from tables. Can a model predict the price of a home from a few examples of recent sales? How much do the column names help?</p>
+      <p>I’ve also used computer vision to study how people spend time in public parks. Outside of research, I enjoy swimming and used to compete.</p>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:shohamg@campus.technion.ac.il">Email</a>
+        <a href="https://github.com/ShohamGR">GitHub</a>
+      </nav>
+    </div>
+    <img class="portrait" src="portrait.jpg" width="200" height="200" alt="Shoham Grunblat outdoors">
+  </header>
+  <section aria-labelledby="research">
+    <h2 id="research">Research &amp; projects</h2>
+    <article>
+      <img src="table.svg" alt="" width="200" height="144">
+      <div>
+        <h3><a href="https://shohamgr.github.io/TabGym/">TabGym: Advancing Few-Shot Tabular Learning with Tabular Language Models</a></h3>
+        <p class="authors"><strong>Shoham Grunblat</strong>, Alan Arazi, Eilam Shapira, Ofir Lindenbaum, Roi Reichart</p>
+        <p>We train and evaluate language models on tables with few labeled examples. We turn the rows into a prompt and use a single forward pass to predict a category or a numerical value.</p>
+        <div class="links"><time>2026</time>
+          <a href="https://shohamgr.github.io/TabGym/">Project</a>
+          <a href="https://github.com/ShohamGR/TabGym">Code</a>
+          <a href="https://huggingface.co/TabGym">Models</a>
+          <a href="https://shohamgr.github.io/TabGym/#citation">BibTeX</a>
+        </div>
+      </div>
+    </article>
+    <article>
+      <img src="park.svg" alt="" width="200" height="144">
+      <div>
+        <h3><a href="https://sipl.ece.technion.ac.il/projects/project-details/?prj_id=11024">Characterizing People’s Activities and Group Sizes in Videos of Public Open Spaces</a></h3>
+        <p class="authors"><strong>Shoham Grunblat</strong>, Liad Mordechai</p>
+        <p>How many people visit a park together, and how long do they stay together? At the Technion’s Signal and Image Processing Lab, we combined YOLOv8 detections with DBSCAN clustering to track group sizes over time.</p>
+        <div class="links"><time>2025</time>
+          <a href="https://sipl.ece.technion.ac.il/projects/project-details/?prj_id=11024">Project</a>
+          <a href="https://sipl.ece.technion.ac.il/wp-content/uploads/2025/05/Poster7483-7411-scaled.png">Poster</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>Design inspired by <a href="https://jonbarron.info/">Jon Barron</a></footer>
+</body>
+</html>
