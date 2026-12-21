@@ -43,12 +43,6 @@ article { grid-template-columns: 192px minmax(0, 1fr); margin-bottom: 10px }
 article > div { padding: 12px 8px }
 .figure { margin: 16px; cursor: zoom-in }
 .figure img { display: block; width: 100%; height: auto }
-.figure img[src$="tabgym.png"], .figure img[src$="lighttar.png"] {
-  aspect-ratio: 1;
-  object-fit: cover;
-}
-.figure img[src$="tabgym.png"] { object-position: right }
-.figure img[src$="lighttar.png"] { object-position: right center }
 h3, .authors { font-size: inherit; margin: 0 }
 .authors { text-wrap: balance }
 .authors strong { white-space: nowrap }
