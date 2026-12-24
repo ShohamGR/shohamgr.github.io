@@ -31,6 +31,7 @@ header, article { display: grid; align-items: center }
 header { grid-template-columns: 63% 37% }
 header > div { padding: 20px }
 .portrait { width: 80%; height: auto; border-radius: 50%; justify-self: center; margin: 20px 0 }
+.portrait img { display: block; width: 100%; height: auto; border-radius: 50%; cursor: zoom-in }
 h1, h2 { font-weight: normal; margin: 0 }
 h1 { font-size: 32px; text-align: center }
 nav { text-align: center; color: #555; line-height: 1.75 }
